@@ -1,0 +1,17 @@
+{
+  "name": "shopcart-bdd-suite",
+  "version": "1.0.0",
+  "description": "Cucumber-js BDD E2E suite for the ShopCart demo store",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "test": "cucumber-js",
+    "test:smoke": "cucumber-js --tags @smoke",
+    "test:api": "cucumber-js --tags @api"
+  },
+  "devDependencies": {
+    "@cucumber/cucumber": "^10.8.0",
+    "@playwright/test": "^1.59.0",
+    "playwright": "^1.59.0"
+  }
+}
